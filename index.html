@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever My Love 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="music/song.mp3" loop></audio>
+<div id="glitter"></div>
+<div id="sparkles"></div>
+
+<div id="page1" class="page active fade">
+<h1 class="title">Welcome My Love 💕</h1>
+<p id="typing"></p>
+<button onclick="startExperience()">Enter Our Love Story 💖</button>
+</div>
+
+<div id="page2" class="page fade">
+<h2>What is your favorite Color? 🎨</h2>
+<button onclick="checkQ1('black')">Black</button>
+<button onclick="checkQ1('pink')">Pink</button>
+<button onclick="checkQ1('yellow')">Yellow</button>
+<p id="popup1"></p>
+</div>
+
+<div id="page3" class="page fade">
+<h2>Where we celebrated our honey moon? 🌴</h2>
+<input type="text" id="chocoAnswer">
+<button onclick="checkQ2()">Submit 💕</button>
+<p id="popup2"></p>
+</div>
+
+<div id="page4" class="page fade gallery">
+<div class="floating-container">
+<div class="heart-frame"><img src="images/img1.jpg"></div>
+<div class="heart-frame"><img src="images/img2.jpg"></div>
+<div class="heart-frame"><img src="images/img3.jpg"></div>
+<div class="heart-frame"><img src="images/img4.jpg"></div>
+<div class="heart-frame"><img src="images/img5.jpg"></div>
+<div class="heart-frame"><img src="images/img6.jpg"></div>
+</div>
+<div class="hug-btn" onclick="goToHug()">💖 Click here if you want a Hug 💖</div>
+</div>
+
+<div id="page5" class="page fade hug">
+<div class="love-text" id="loveMessage"></div>
+<video id="finalVideo" muted playsinline>
+<source src="video/mylove.mp4" type="video/mp4">
+</video>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
